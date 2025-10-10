@@ -44,7 +44,7 @@ const Home = () => {
           <img 
             src={companyInfo.logo} 
             alt={companyInfo.name} 
-            className="h-16 md:h-20 object-contain transition-transform duration-300 hover:scale-105"
+            className="h-20 md:h-24 lg:h-28 object-contain transition-transform duration-300 hover:scale-105 drop-shadow-lg"
           />
           <Button 
             onClick={() => handleWhatsAppClick()}
