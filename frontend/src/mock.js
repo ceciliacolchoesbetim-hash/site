@@ -36,14 +36,16 @@ export const products = [
     name: "Box Baú Premium - Bege",
     description: "Box baú com estrutura em madeira de reflorestamento sustentável. Amplo espaço interno para organização. Disponível em tecidos nobres: camurça, suede, corino e linho.",
     image: "https://customer-assets.emergentagent.com/job_sono-perfeito-1/artifacts/dr0rud5l_Imagem%20do%20WhatsApp%20de%202025-10-10%20%C3%A0%28s%29%2011.25.45_c265c62f.jpg",
-    features: ["Madeira Sustentável", "Sistema Hidráulico", "4 Opções de Tecido"]
+    features: ["Madeira Sustentável", "Sistema Hidráulico", "4 Opções de Tecido"],
+    colors: ["#E8D5B7", "#6B4423", "#6B7280", "#1F2937"]
   },
   {
     id: 5,
     name: "Box Baú Premium - Cinza",
     description: "Box baú elegante com acabamento premium em tecido de alta qualidade. Pistão hidráulico de fácil abertura. Madeira certificada de reflorestamento. Cores disponíveis: bege, marrom, cinza e preto.",
     image: "https://customer-assets.emergentagent.com/job_sono-perfeito-1/artifacts/g3tf3qcl_Imagem%20do%20WhatsApp%20de%202025-10-10%20%C3%A0%28s%29%2011.25.45_13d268d7.jpg",
-    features: ["4 Cores Disponíveis", "Grande Capacidade", "Design Moderno"]
+    features: ["Grande Capacidade", "Design Moderno"],
+    colors: ["#E8D5B7", "#6B4423", "#6B7280", "#1F2937"]
   }
 ];
 
