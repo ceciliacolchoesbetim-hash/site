@@ -30,6 +30,20 @@ export const products = [
     description: "Pillow top com molas ensacadas para conforto supremo. Tecnologia avançada para noites perfeitas de descanso.",
     image: "https://customer-assets.emergentagent.com/job_96ee5d79-1e94-4ffa-b410-e1a9400ea9be/artifacts/zm7vzeg8_Imagem%20do%20WhatsApp%20de%202025-10-10%20%C3%A0%28s%29%2011.15.39_9b6fac05.jpg",
     features: ["Pillow Top", "Molas Ensacadas", "No Turn"]
+  },
+  {
+    id: 4,
+    name: "Box Baú Premium - Bege",
+    description: "Box baú com estrutura em madeira de reflorestamento sustentável. Amplo espaço interno para organização. Disponível em tecidos nobres: camurça, suede, corino e linho.",
+    image: "https://customer-assets.emergentagent.com/job_sono-perfeito-1/artifacts/dr0rud5l_Imagem%20do%20WhatsApp%20de%202025-10-10%20%C3%A0%28s%29%2011.25.45_c265c62f.jpg",
+    features: ["Madeira Sustentável", "Sistema Hidráulico", "4 Opções de Tecido"]
+  },
+  {
+    id: 5,
+    name: "Box Baú Premium - Cinza",
+    description: "Box baú elegante com acabamento premium em tecido de alta qualidade. Pistão hidráulico de fácil abertura. Madeira certificada de reflorestamento. Cores disponíveis: bege, marrom, cinza e preto.",
+    image: "https://customer-assets.emergentagent.com/job_sono-perfeito-1/artifacts/g3tf3qcl_Imagem%20do%20WhatsApp%20de%202025-10-10%20%C3%A0%28s%29%2011.25.45_13d268d7.jpg",
+    features: ["4 Cores Disponíveis", "Grande Capacidade", "Design Moderno"]
   }
 ];
 
