@@ -168,6 +168,24 @@ const Home = () => {
                       </Badge>
                     ))}
                   </div>
+                  
+                  {/* Color Options for Box Baú */}
+                  {product.colors && (
+                    <div className="mb-4 flex items-center gap-3">
+                      <span className="text-sm text-gray-600 font-medium">Cores disponíveis:</span>
+                      <div className="flex gap-2">
+                        {product.colors.map((color, idx) => (
+                          <div
+                            key={idx}
+                            className="w-6 h-6 rounded-full border-2 border-gray-300 shadow-sm hover:scale-110 transition-transform duration-200 cursor-pointer"
+                            style={{ backgroundColor: color }}
+                            title={["Bege", "Marrom", "Cinza", "Preto"][idx]}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  
                   <Button 
                     onClick={() => handleWhatsAppClick(product.name)}
                     className="w-full bg-[#25D366] hover:bg-[#1faa52] text-white font-semibold py-3 rounded-lg transition-all duration-300 hover:shadow-lg"
