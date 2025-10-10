@@ -41,11 +41,13 @@ const Home = () => {
         }`}
       >
         <div className="container mx-auto px-4 flex items-center justify-between">
-          <img 
-            src={companyInfo.logo} 
-            alt={companyInfo.name} 
-            className="h-20 md:h-24 lg:h-28 object-contain transition-transform duration-300 hover:scale-105 drop-shadow-lg"
-          />
+          <div className="bg-white p-2 rounded-lg shadow-sm">
+            <img 
+              src={companyInfo.logo} 
+              alt={companyInfo.name} 
+              className="h-20 md:h-24 lg:h-28 object-contain transition-transform duration-300 hover:scale-105"
+            />
+          </div>
           <Button 
             onClick={() => handleWhatsAppClick()}
             className="bg-[#25D366] hover:bg-[#1faa52] text-white font-semibold px-4 md:px-6 py-2 md:py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
