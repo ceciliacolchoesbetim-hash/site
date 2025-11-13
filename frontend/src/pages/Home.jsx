@@ -29,6 +29,17 @@ const Home = () => {
     const message = productName 
       ? `Olá! Gostaria de saber mais sobre o ${productName}.`
       : "Olá! Gostaria de saber mais sobre os colchões.";
+    
+    // Track conversion in Google Ads
+    if (typeof window.gtag !== 'undefined') {
+      window.gtag('event', 'conversion', {
+        'send_to': 'AW-16664967970/whatsapp_click',
+        'event_category': 'engagement',
+        'event_label': productName || 'general_contact',
+        'value': 1.0
+      });
+    }
+    
     window.open(`${companyInfo.whatsappLink}?text=${encodeURIComponent(message)}`, "_blank");
   };
 
